@@ -113,6 +113,7 @@ Defi Protocols:
 - [Jet Protocol V2](https://github.com/jet-lab/jet-v2) ![](https://img.shields.io/github/stars/jet-lab/jet-v2.svg?style=social) Implementation of the Jet Protocol V2 programs for Solana
 - [Marinade Finance Liquid Staking Program](https://github.com/marinade-finance/liquid-staking-program) ![](https://img.shields.io/github/stars/marinade-finance/liquid-staking-program.svg?style=social)
 - [Jupiter Aggregator API Rust Bindings](https://github.com/mvines/rust-jup-ag) [](https://img.shields.io/github/stars/mvines/rust-jup-ag.svg?style=social)
+- [FTL](https://github.com/staccDOTsol/ftl) ![](https://img.shields.io/github/stars/staccDOTsol/ftl.svg?style=social) Real-time 37-DEX Solana LP firehose, Anchor IDL researcher, and non-custodial atomic lp-zap v4 composer ([app](https://ftl.holosol.xyz))
 
 Canonical open source examples:
 - [SPL Token Lending](https://github.com/solana-labs/solana-program-library/tree/master/token-lending) ![](https://img.shields.io/github/stars/solana-labs/solana-program-library.svg?style=social) A lending protocol for the Token program on the Solana blockchain inspired by Aave and Compound
@@ -159,6 +160,7 @@ Canonical open source examples:
 
 - [Holaplex's NFT Indexer](https://github.com/holaplex/indexer) ![](https://img.shields.io/github/stars/holaplex/indexer.svg?style=social)
 - [Metaplex's NFT Indexer](https://github.com/metaplex-foundation/digital-asset-validator-plugin) ![](https://img.shields.io/github/stars/metaplex-foundation/digital-asset-validator-plugin.svg?style=social)
+- [Holosol SuperRPC](https://github.com/staccDOTsol/holosol-iaas) ![](https://img.shields.io/github/stars/staccDOTsol/holosol-iaas.svg?style=social) Zero-signup 14-chain Solana and EVM JSON-RPC, WSS, and Yellowstone gRPC gateway with 100x+ limits, x402 v2, and Zero-SDK /x402/claim session URLs ([site](https://holosol.xyz))
 
 ## SDKs
 
