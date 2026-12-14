@@ -138,6 +138,7 @@ Canonical open source examples:
 - [Cardinal Lab's Namespaces](https://github.com/cardinal-labs/cardinal-namespaces) ![](https://img.shields.io/github/stars/cardinal-labs/cardinal-namespaces.svg?style=social) Cardinal program for mapping string names to data on-chain. Names are organized into logical groupings called namespaces. Namespaces authority can optionally set a rental price. Names are represented as NFTs wrapped using cardinal-token-manager
 - [Wordcel](https://github.com/Wordcel/wordcel) ![](https://img.shields.io/github/stars/Wordcel/wordcel.svg?style=social) V1 of the Wordcel social protocol, with emphasis on long-form blogging at the moment
 - [Bonfida's Name Service Guide](https://github.com/Bonfida/solana-name-service-guide) possibly deprecated ?? not sure
+- [ValkNet](https://github.com/ekzege-tech/valknet) ![](https://img.shields.io/github/stars/ekzege-tech/valknet.svg?style=social) Open-source post-quantum messenger and stealth payments on Solana devnet (hybrid X25519 + ML-KEM-768, Token-2022 one-time addresses, self-hostable relays)
 
 ### Frameworks
 
