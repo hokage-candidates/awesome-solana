@@ -82,6 +82,7 @@ SolHack Courses:
 - [Official Solana Explorer](https://explorer.solana.com/)
 - [Solana FM](https://solana.fm/)
 - [Solscan](https://solscan.io/)
+- [AutoCat](https://autocatsol.com/) - Free Solana token and pool reads: RugCheck score with authorities, bundle grouping by funding source, top holders with the pool removed, and a depth estimate for your size. No wallet or signup.
 
 ## Code
 
