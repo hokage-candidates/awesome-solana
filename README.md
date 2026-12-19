@@ -221,6 +221,8 @@ Solend Protocol's Auditing Presentation:
 Ackee-Blockchain:
 - [Trident](https://usetrident.xyz/) - Fuzzing framework for Solana smart contracts
 
+- [Lanova AlphaPulse](https://lanovacrypto.com/check/) - Free new-coin safety scanner with PASS / VETOED / NOT CHECKED verdicts.
+
 ## Contributing
 
 Contributions are received with 💜
