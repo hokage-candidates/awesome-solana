@@ -127,6 +127,8 @@ Canonical open source examples:
 
 - [Wormhole](https://github.com/wormhole-foundation/wormhole) ![](https://img.shields.io/github/stars/wormhole-foundation/wormhole.svg?style=social) A reference implementation for the Wormhole blockchain interoperability protocol. See more information about [wormhole here](https://wormhole.com/).
 
+- [Bitpont Bridge](https://www.bitpont.com/bridge/solana/usdc/ethereum/usdc/) Compare expected and minimum USDC output, provider costs and estimated arrival for transfers from Solana to Ethereum.
+
 ### Oracles
 
 - [Switchboard](https://github.com/switchboard-xyz/switchboard-v2) ![](https://img.shields.io/github/stars/switchboard-xyz/switchboard-v2.svg?style=social) ([docs](https://docs.switchboard.xyz/)) Switchboard provides a permission-less data layer to bridge the gap between the internet and web3.
