@@ -154,6 +154,8 @@ Canonical open source examples:
 ### Libraries
 
 - [Sokoban](https://github.com/Ellipsis-Labs/sokoban) ![](https://img.shields.io/github/stars/Ellipsis-Labs/sokoban.svg?style=social) Compact, efficient data structures in contiguous byte arrays (for use in Solana smart contracts)
+- [Solana Token Meta](https://github.com/blixtrade/solana-token-meta) ![](https://img.shields.io/github/stars/blixtrade/solana-token-meta.svg?style=social) Resolve token metadata from any source: on-chain, Jupiter strict-list, or custom overrides
+- [Solana TX Parse](https://github.com/blixtrade/solana-tx-parse) ![](https://img.shields.io/github/stars/blixtrade/solana-tx-parse.svg?style=social) Parse Solana swap transactions across Jupiter, Raydium, Orca, and pump.fun into typed results
 
 ### Indexers
 
@@ -171,6 +173,7 @@ Canonical open source examples:
 - [SolanaKT](https://github.com/metaplex-foundation/SolanaKT) ![](https://img.shields.io/github/stars/metaplex-foundation/SolanaKT.svg?style=social) Solana SDK for Kotlin
 - [Solders](https://github.com/kevinheavey/solders) ![](https://img.shields.io/github/stars/kevinheavey/solders.svg?style=social) Python wrapper for Rust SDK
 - [solanaj](https://github.com/skynetcap/solanaj) ![](https://img.shields.io/github/stars/p2p-org/solanaj.svg?style=social) Solana blockchain client, written in pure Java
+- [Memecoin API](https://github.com/blixtrade/memecoin-api) ![](https://img.shields.io/github/stars/blixtrade/memecoin-api.svg?style=social) TypeScript/Python SDK for 88 memecoin endpoints: prices, holders, metadata, risk scores, launches, Token-2022
 
 ## IDEs
 
@@ -220,6 +223,9 @@ Solend Protocol's Auditing Presentation:
 
 Ackee-Blockchain:
 - [Trident](https://usetrident.xyz/) - Fuzzing framework for Solana smart contracts
+
+Token Safety:
+- [Solana Rug Checker](https://github.com/blixtrade/solana-rug-checker) ![](https://img.shields.io/github/stars/blixtrade/solana-rug-checker.svg?style=social) CLI tool that scores tokens 0–100 for rug risk: checks authorities, Token-2022 traps, holder concentration, and batch mode
 
 ## Contributing
 
